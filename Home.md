@@ -1,1 +1,1 @@
-Welcome to the gaia wiki!
+Welcome to GAIA wiki
